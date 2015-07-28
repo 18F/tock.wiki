@@ -1,0 +1,5 @@
+Hiring as a Service / USDS
+
+This is billable time spent searching for, meeting with and evaluating candidates that come from the USDS pipeline, for various positions across the digital service (including 18F).
+
+Agency name: GSA- OCSIT
